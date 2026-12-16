@@ -1,7 +1,7 @@
 ### Simple application for shortening the url ###
 This is a simple spring boot based application
-* To generate short or tinny url easy of sharing
-* To allow redirections to original url based on shorten url
+* To generate short or tiny url for easy sharing
+* To allow redirections to original url based on shortened url
 
 #### Setup ####
 * Extract application binary to a suitable location
@@ -36,8 +36,8 @@ Attributes
 }
 ```
 
-##### URL Redirecter #####
-This endpoint will be used to redirect to actuall url upon acessing the short url
+##### URL Redirector #####
+This endpoint will be used to redirect to actual url upon accessing the short url
 
 **Request**
 
