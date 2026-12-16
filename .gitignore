@@ -1,1 +1,39 @@
-.vscode/*
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Maven wrapper jar is OK
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven build output
+target/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# IDE - VS Code
+.vscode/
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+
+# Logs
+logs/
+*.log
+deployment/logs/
+bin/logs/
+
+# Environment
+.env
